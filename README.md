@@ -60,6 +60,7 @@ Smart-Municipal-AI/
 ├── yolo26n.pt                 # Base YOLO26n pretrained weights
 ├── .gitattributes             # Git LFS tracking configuration for large model files
 └── .gitignore                 # Ignored cache, environment & temporary files
+```
 
 ---
 
@@ -69,6 +70,7 @@ Smart-Municipal-AI/
 ```bash
 git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
 cd <your-repo-name>
+```
 
 ### 2. Set Up the Backend (`ai-services`)
 ```bash
